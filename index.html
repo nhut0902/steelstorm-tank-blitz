@@ -3107,6 +3107,8 @@ const TANK_RAW=[
  {id:"hoalong",n:"Hỏa Long",nat:"Việt Nam",code:"VN",cls:"medium",spec:"overheat",heatRate:6.8,coolRate:13.5,spName:"QUÁ NHIỆT HỎA LONG",spDesc:"Pháo nhiệt bắn liên tục. Mỗi phát nóng thêm, quá nhiệt khóa bắn tới khi nguội 28%, càng nóng càng tản.",hp:1380,sp:14.0,kmh:64,dmg:98,rl:0.19,tur:1.05,pen:300,armor:172,col:0x44502e,col2:0xd86a28,bar:1.06,cal:0.9,w:1.03,h:1.0,l:1.02,tw:1.0,th:0.98,tl:1.0,view:148,pref:57,gun:"Pháo nhiệt 85 mm Hỏa Long",desc:"Hỏa Long của Việt Nam: tăng trung pháo nhiệt bắn liên tục, nòng đỏ như rồng phun lửa."},
  {id:"pele",n:"Pele Núi Lửa",nat:"Anh",code:"GB",cls:"td",spec:"overheat",heatRate:8,coolRate:11.5,spName:"QUÁ NHIỆT PELE",spDesc:"TD pháo nhiệt đạn nặng bắn liên tục, nóng nhanh nguội chậm. Quá nhiệt khóa bắn tới 28%, giữ loạt ngắn để đạn khỏi tản.",hp:1260,sp:12.4,kmh:56,dmg:126,rl:0.26,tur:0.9,pen:330,armor:158,col:0x4a4038,col2:0xc45a28,bar:1.22,cal:0.94,w:1.02,h:0.97,l:1.06,tw:0.98,th:0.95,tl:1.0,view:156,pref:82,gun:"Pháo nhiệt 105 mm Pele",desc:"Pele Núi Lửa: TD đạn nhiệt nặng, xả loạt ngắn là san phẳng sườn địch."},
  {id:"agni",n:"Agni Thần Lửa",nat:"Ấn Độ",code:"IN",cls:"heavy",spec:"overheat",heatRate:9,coolRate:11,spName:"QUÁ NHIỆT AGNI",spDesc:"Tăng nặng pháo nhiệt đạn rất nặng, mỗi phát nóng nhiều. Quá nhiệt khóa bắn tới khi nguội 28%, nóng cao đạn tản mạnh.",hp:1980,sp:10.2,kmh:50,dmg:152,rl:0.32,tur:0.8,pen:326,armor:244,col:0x4e4234,col2:0xcc7028,bar:1.12,cal:1.02,w:1.07,h:1.04,l:1.05,tw:1.0,th:1.0,tl:1.02,view:142,pref:58,gun:"Pháo nhiệt 120 mm Agni",desc:"Agni Thần Lửa: tăng nặng pháo nhiệt, mỗi loạt đạn như núi lửa phun."},
+ {id:"sarmat120",n:"RS-28 Sarmat Premium · 120 Đầu Đạn",nat:"Nga",code:"RU",cls:"spg",prem:1,model:"prem-satan",spec:"satan",warheads:120,spName:"QUÉT TÀNG HÌNH · 120 ĐẦU ĐẠN MIRV",spDesc:"Bản Premium 120 đầu đạn: radar quét lộ MỌI xe địch ẩn giấu, 120 đầu đạn MIRV chia đủ số khóa diệt từng xe địch, mỗi đầu 600 sát thương (HE/HESH 900). Nạp lâu, giáp giấy.",hp:1150,sp:11.6,kmh:44,dmg:580,rl:52,tur:0.4,trav:0.35,view:155,pref:155,splash:9,shellSp:62,rocket:3,pen:420,armor:115,col:0x1e2426,col2:0xffc21c,bar:0.18,cal:0.42,w:1.12,h:1.05,l:1.22,tw:1,th:1,tl:1,clsName:"ICBM · 120 MIRV",clsShort:"SARMAT 120",gun:"ICBM RS-28 Sarmat · 120 đầu đạn MIRV quét tàng hình",desc:"RS-28 Sarmat bản Premium 120 đầu đạn quét tàng hình: bấm PHÁO BINH chọn khu vực rồi phóng, radar lộ sạch địch ẩn nấp, 120 đầu đạn khóa diệt từng xe địch."},
+ {id:"bosstwin",n:"BOSS 2 NÒNG KHỔNG LỒ",nat:"Boss",code:"DE",cls:"heavy",prem:1,model:"fx-boss",spec:"titan",resist:{expl:65,fire:40},spName:"GIÁP SIÊU TRÂU · KHÁNG NỔ 65%",spDesc:"Boss 2 nòng khổng lồ LV70+: giáp siêu trâu, kháng nổ 65% (bom/pháo/tên lửa/HE giảm mạnh), 2 pháo bắn luân phiên hoặc SALVO.",hp:5200,sp:10.5,kmh:38,dmg:520,rl:8.5,mag:2,magType:"twin",intra:0.6,twin:1,tur:0.8,pen:480,armor:620,col:0x33291c,col2:0xff5040,bar:1.5,cal:1.7,w:1.45,h:1.3,l:1.45,tw:1.45,th:1.25,tl:1.35,view:150,pref:70,clsName:"Boss 2 nòng",clsShort:"BOSS 2 NÒNG",gun:"2 × pháo 210 mm Boss",desc:"Boss 2 nòng khổng lồ giáp siêu trâu kháng nổ, chỉ xuất hiện Đấu Boss LV70 trở lên."},
  {id:"supervip",n:"SIÊU VIP · Chiến Thần Thép",nat:"Việt Nam",code:"VN",cls:"heavy",prem:1,model:"fx-boss",spec:"titan",spName:"SIÊU VIP · THƯỞNG HUẤN LUYỆN 100 LEVEL",spDesc:"Tank mạnh nhất garage: máu, pháo, xuyên giáp, giáp và tốc độ đều vượt mọi xe thường/VIP hiện có. Chỉ mở khi thắng Level 100 HUẤN LUYỆN QUÂN ĐỘI, mở xong đem đánh trận thật mọi chế độ.",hp:4300,sp:14.8,kmh:66,dmg:1480,rl:4.6,tur:1.25,pen:560,armor:460,col:0x2a2418,col2:0xffc21c,bar:1.42,cal:1.62,w:1.22,h:1.16,l:1.28,tw:1.28,th:1.14,tl:1.18,view:172,pref:66,clsName:"Tăng SIÊU VIP",clsShort:"SIÊU VIP",gun:"Pháo 180 mm Chiến Thần",desc:"Chiến Thần Thép SIÊU VIP: phần thưởng tối thượng của HUẤN LUYỆN QUÂN ĐỘI 100 level. Giáp vàng đen, pháo 180 mm, máu và hỏa lực vượt mọi tank trong garage — mở khóa xong là đem đi đánh trận thật."}
 ];
 function makeTankDef(r){
@@ -3143,7 +3145,7 @@ function makeTankDef(r){
     len:base.len*(r.l||1),radius:base.radius*(r.w||1),
     col:r.col,col2:r.col2,barrel:r.bar||1,caliber:r.cal||1,
     w:r.w||1,h:r.h||1,l:r.l||1,tw:r.tw||1,th:r.th||1,tl:r.tl||1,gun:r.gun,
-    prem:!!r.prem,model:r.model||null,drone:r.drone||0,droneCtl:r.droneCtl||0,atgm:r.atgm||0,aa:r.aa||0,atgmAmmo:r.atgmAmmo||6,missileOnly:r.missileOnly||0,atgmCd:r.atgmCd||9,heatRate:r.heatRate||0,coolRate:r.coolRate||0,shellScale:r.shellScale||1,sp:r.spec||null,spName:r.spName||"",spDesc:r.spDesc||"",
+    prem:!!r.prem,model:r.model||null,drone:r.drone||0,droneCtl:r.droneCtl||0,atgm:r.atgm||0,aa:r.aa||0,atgmAmmo:r.atgmAmmo||6,missileOnly:r.missileOnly||0,atgmCd:r.atgmCd||9,heatRate:r.heatRate||0,coolRate:r.coolRate||0,shellScale:r.shellScale||1,sp:r.spec||null,spName:r.spName||"",spDesc:r.spDesc||"",resist:r.resist||null,warheads:r.warheads||0,
     tier:r.prem?11:clamp(Math.round(3+r.hp/380+r.dmg/115),5,10)
   });
 }
@@ -10508,7 +10510,7 @@ function fireShell(tank,dirOverride,opts){
     if(def.sp==="satan"){
       shellObj.satan=true;
       shellObj.satanAmmo=opts.ammoId||"AP";
-      shellObj.satanDmg=(shellObj.satanAmmo==="HE"||shellObj.satanAmmo==="HESH")?900:600;
+      shellObj.satanDmg=(shellObj.satanAmmo==="HE"||shellObj.satanAmmo==="HESH")?900:600;shellObj.satanN=def.warheads||112;
       satanScan(tank); // radar quét lộ mọi địch ẩn giấu ngay khi phóng
     }
     shellObj.autoTrack=true;
@@ -10873,7 +10875,7 @@ function satanWarheadImpact(s,tgt){
     if(L.left<=0){
       delete satanLaunches[s.launchId];
       if(L.owner&&L.owner.isPlayer)
-        announce("SATAN: 112 ĐẦU ĐẠN DIỆT "+L.kills+" XE ĐỊCH! +"+(L.kills*5)+" vàng");
+        announce("ĐẦU ĐẠN DIỆT "+L.kills+" XE ĐỊCH! +"+(L.kills*5)+" vàng");
       else if(G.player&&L.kills>0)
         announce("SATAN ĐỊCH ĐÃ GIÁNG XUỐNG — đội ta mất "+L.kills+" xe!");
       updateRosters();updateScore();
@@ -10896,7 +10898,7 @@ function separateSatan(s){
      giết từng xe (600/900 một đầu, trừ khiên/giáp), ưu tiên Satan địch
      rồi xe yếu máu nhất: đạn thường diệt ~50 xe, đạn nổ HE/HESH ~60 xe
      trong 100v100. Đầu đạn thừa (trận nhỏ) rải thêm vòng hai. */
-  const N=112,warheads=[],assign=[];
+  const N=s.satanN||112,warheads=[],assign=[];
   const ordered=enemies.slice().sort((a,b)=>
     ((a.def.id==="satanvip"?0:1)-(b.def.id==="satanvip"?0:1))||
     (satanNeed(s,a)-satanNeed(s,b))||(a.hp-b.hp));
@@ -10945,9 +10947,30 @@ function separateSatan(s){
     G.sarmatCam.satan=true;G.sarmatCam.lock=null;
   }
   explosionFX(s.pos.clone(),true);
-  if(s.owner.isPlayer)announce("SATAN ĐÃ TÁCH 112 ĐẦU ĐẠN — khóa diệt từng xe địch, "+
+  /* SPRINT ABM Boss LV80+: Mach 10 trong 5s, 100G — đánh chặn đầu đạn Sarmat */
+  if(G.boss&&(G.trainingLevel||1)>=80&&N>=112){
+    const interceptN=Math.min(48,Math.floor(N*0.4));
+    announce("SPRINT ABM XUẤT KÍCH — 0 lên Mach 10 trong 5 giây, chịu 100G, đánh chặn "+interceptN+"/"+N+" đầu đạn Sarmat!");
+    bombWarnShow(true,"SPRINT MACH 10 · 100G — ĐANG ĐÁNH CHẶN ĐẦU ĐẠN!");
+    setTimeout(()=>bombWarnShow(false),3200);
+    window.__sprintIntercepted=interceptN;
+    warheads.slice(0,interceptN).forEach((wh,i)=>{
+      setTimeout(()=>{
+        if(wh.impacted||!G.shells.includes(wh))return;
+        wh.impacted=true;
+        explosionFX(wh.pos.clone(),true);
+        AudioSys.boom(0.9,G.player?wh.pos.distanceTo(G.player.group.position):120,"splash");
+        scene.remove(wh.mesh);
+        const ix=G.shells.indexOf(wh);if(ix>=0)G.shells.splice(ix,1);
+        const L=satanLaunches[wh.launchId];
+        if(L){L.left--;if(L.left<=0)delete satanLaunches[wh.launchId];}
+        if(i===interceptN-1)announce("SPRINT ĐÃ ĐÁNH CHẶN "+interceptN+" đầu đạn — số còn lại vẫn lao xuống, tản ra!");
+      },900+i*90);
+    });
+  }
+  if(s.owner.isPlayer)announce("SATAN ĐÃ TÁCH "+N+" ĐẦU ĐẠN — khóa diệt từng xe địch, "+
     (s.satanDmg||600)+" sát thương một đầu đạn!");
-  else if(G.player)announce("CẢNH BÁO: 112 ĐẦU ĐẠN SATAN ĐANG LAO XUỐNG!");
+  else if(G.player)announce("CẢNH BÁO: "+N+" ĐẦU ĐẠN ĐANG LAO XUỐNG!");
 }
 /* ---------------- OT-55 RỒNG LỬA: phun lửa liên tục ----------------
    Giữ BẮN là cột lửa 54 m phun ra: địch trong hình nón lửa bị thiêu
@@ -15102,6 +15125,7 @@ function startBattle(){
       if(G.boss&&G.trainingLevel>=10){
         const counter=bossCounterDefs(allyDefs,G.trainingLevel,wantN);
         G.bossCounterInfo=counter._counterInfo;
+        if(G.trainingLevel>=70&&counter.length)counter[0]=tankById("bosstwin");
         return counter;
       }
       const out=[];for(let i=0;i<wantN;i++){
@@ -15309,7 +15333,7 @@ function startBattle(){
     else{clearInterval(iv);cd.classList.add("hidden");if(G.state==="countdown")G.state="battle";}
   },750);
   announce(G.boss?
-    "ĐẤU BOSS LEVEL "+G.trainingLevel+"/100 — "+allyDefs.length+"v"+enemyDefs.length+" hai bên bằng nhau! Bot Boss máu x"+trainCfg.hpMult.toFixed(2)+", hỏa lực x"+trainCfg.dmgMult.toFixed(2)+"."+(G.trainingLevel>=10?" Địch biết đội fen chọn tank gì và đã bốc xe COUNTER đúng từng xe"+(G.trainingLevel>=50?", có xe Boss siêu mạnh":"")+"! Địch còn 2 xe cuối sẽ tiếp tế thêm 5 tank, tối đa "+G.bossWavesTotal+" đợt.":"")+" Thắng lên level, thắng LV100 mở SIÊU VIP đem đánh trận thật!":
+    "ĐẤU BOSS LEVEL "+G.trainingLevel+"/100 — "+allyDefs.length+"v"+enemyDefs.length+" hai bên bằng nhau! Bot Boss máu x"+trainCfg.hpMult.toFixed(2)+", hỏa lực x"+trainCfg.dmgMult.toFixed(2)+"."+(G.trainingLevel>=10?" Địch biết đội fen chọn tank gì và đã bốc xe COUNTER đúng từng xe"+(G.trainingLevel>=50?", có xe Boss siêu mạnh":"")+"! Địch còn 2 xe cuối sẽ tiếp tế thêm 5 tank, tối đa "+G.bossWavesTotal+" đợt."+(G.trainingLevel>=20?" LV20+ có MÁY BAY NÉM BOM địch.":"")+(G.trainingLevel>=30?" LV30+ PHÁO BINH BẮN LOẠT.":"")+(G.trainingLevel>=40?" LV40+ TÊN LỬA HÀNH TRÌNH.":"")+(G.trainingLevel>=50?" LV50+ B-52 RẢI THẢM BOM.":"")+(G.trainingLevel>=60?" LV60+ SARMAT PREMIUM 120 ĐẦU ĐẠN quét tàng hình.":"")+(G.trainingLevel>=70?" LV70+ BOSS 2 NÒNG KHỔNG LỒ giáp siêu trâu kháng nổ.":"")+(G.trainingLevel>=80?" LV80+ SPRINT ABM Mach 10/100G đánh chặn Sarmat.":"")+(G.trainingLevel>=50?" CẢNH BÁO: LV50+ yêu cầu huấn luyện cao và trang bị mạnh — mang xe mạnh nhất, đội hình đủ quân!":""):"")+" Thắng lên level, thắng LV100 mở SIÊU VIP đem đánh trận thật!":
     G.training?
     "HUẤN LUYỆN map riêng rộng 2400m — "+allyDefs.length+" tank ta + "+trainingState().troops+" quân/phe, 3 xe địch yếu làm bia. Bấm DẠY BOT đặt xe địch NGẪU NHIÊN trước mặt, đồng đội cùng bắn, dạy lệnh cho bot/lính — lệnh được lưu nhớ!":G.ancient?("CỔ ĐẠI 1.000.000 — "+ANCIENT_CAMPAIGNS[(G.ancientIdx||0)%6].name+"! 3 xe tăng trước thành lũy: bắn phá cổng, quét lính charge, né tên lửa cổ + pháo đá. Counter 1.000.000 giảm theo mỗi loạt đạn — hết đạn/dầu là thua dần!"):G.mega?
     "ĐẠI CHIẾN 100v100 trên "+currentMap.name+" — map rộng 720m, 200 xe tăng! "+
@@ -19229,7 +19253,7 @@ function renderBossPanel(){
   if(best)best.onclick=()=>{trainingState().bossAllyIds=[];bossEnsureAllyIds();
     saveWallet(true);renderBossPanel();showToast("Đã tự chọn đội đồng đội mạnh nhất!");};
   const cfg=trainingCfg(trS.level,true),note=$("bossPanelNote");
-  if(note)note.textContent="Level "+trS.level+"/100: bên fen "+n+" tank (fen + "+(n-1)+" đồng đội FEN TỰ CHỌN từng xe ở danh sách trên, đội được lưu lại) đấu "+n+" tank Boss — hệ thống tự cân bằng hai bên bằng nhau. Bot Boss máu x"+cfg.hpMult.toFixed(2)+", hỏa lực x"+cfg.dmgMult.toFixed(2)+", càng lên level càng khủng, LV100 khó gấp đôi."+(trS.level>=10?" Từ LV10 địch biết đội fen chọn tank gì và bốc xe COUNTER đúng từng xe"+(trS.level>=50?", có xe Boss siêu mạnh":"")+"; địch còn 2 xe cuối tự tiếp tế thêm 5 tank, tối đa "+bossWavesTotal(trS.level)+" đợt.":"")+" Thắng lên level, thắng LV100 mở SIÊU VIP đánh trận thật.";
+  if(note)note.textContent="Level "+trS.level+"/100: bên fen "+n+" tank (fen + "+(n-1)+" đồng đội FEN TỰ CHỌN từng xe ở danh sách trên, đội được lưu lại) đấu "+n+" tank Boss — hệ thống tự cân bằng hai bên bằng nhau. Bot Boss máu x"+cfg.hpMult.toFixed(2)+", hỏa lực x"+cfg.dmgMult.toFixed(2)+", càng lên level càng khủng, LV100 khó gấp đôi."+(trS.level>=10?" Từ LV10 địch biết đội fen chọn tank gì và bốc xe COUNTER đúng từng xe"+(trS.level>=50?", có xe Boss siêu mạnh":"")+"; địch còn 2 xe cuối tự tiếp tế thêm 5 tank, tối đa "+bossWavesTotal(trS.level)+" đợt."+(trS.level>=20?" LV20+ máy bay ném bom địch.":"")+(trS.level>=30?" LV30+ pháo binh bắn loạt.":"")+(trS.level>=40?" LV40+ tên lửa hành trình.":"")+(trS.level>=50?" LV50+ B-52 rải thảm bom.":"")+(trS.level>=60?" LV60+ Sarmat Premium 120 đầu đạn quét tàng hình.":"")+(trS.level>=70?" LV70+ Boss 2 nòng khổng lồ giáp siêu trâu kháng nổ.":"")+(trS.level>=80?" LV80+ Sprint ABM Mach 10/100G chống Sarmat 120.":"")+(trS.level>=50?" CẢNH BÁO: LV50+ yêu cầu huấn luyện cao và trang bị mạnh!":""):"")+" Thắng lên level, thắng LV100 mở SIÊU VIP đánh trận thật.";
 }/* ===== HUẤN LUYỆN: dạy lính AI + đặt vật cản realtime + bộ nhớ =====
    Cơ chế học thật: KHÔNG phải AI tự học sâu. Đây là bộ nhớ lệnh:
    mỗi lần fen dạy 1 lệnh (bám theo/giữ vị trí/tấn công/nấp bắn/rút lui)
@@ -22970,10 +22994,14 @@ function bombWarnShow(on,txt){
 }
 function combinedSpawn(){
   combinedClear();
-  if(G.ancient||G.training)return; /* CỔ ĐẠI/HUẤN LUYỆN: không máy bay ném bom gây nhiễu */
+  G.bossArtyCd=rand(9,13);G.bossCruiseCd=rand(14,20);G.bossSarmatCd=rand(20,28);G.bossArtyQueue=[];
+  if(G.ancient)return;
+  if(G.training&&!G.boss)return; /* HUẤN LUYỆN thường: không máy bay gây nhiễu */
+  if(G.boss&&(G.trainingLevel||1)<20)return; /* Boss LV<20: chưa có không quân địch */
   if(G.air&&G.air.active)return; // máy bay hai phe ở TẤT CẢ map/chế độ tank
   /* Có MÁY BAY NÉM BOM thật hai phe (B-52 / Tu-95) + tiêm kích hộ tống */
-  const defs=(G.combined15||G.grand||G.mega)?
+  const defs=G.boss?(((G.trainingLevel||1)>=50)?[["b52",1],["tu95",1],["su57",1]]:[["tu95",1]]):
+    (G.combined15||G.grand||G.mega)?
     [["su30vn",0],["f16us",0],["b52",0],["gripen",0],
      ["su57",1],["mig21",1],["tu95",1],["j20",1]]:
     [["su30vn",0],["b52",0],["su57",1],["tu95",1]];
@@ -22985,6 +23013,7 @@ function combinedSpawn(){
     combinedPlanes.push(p);
   });
   window.__combinedPlanes=combinedPlanes;
+  if(G.boss){announce("CẢNH BÁO KHÔNG QUÂN BOSS LV"+G.trainingLevel+" — máy bay ném bom địch Tu-95 trên đầu: thấy vòng đỏ + cảnh báo BOM RƠI là tránh ngay, xe PHÒNG KHÔNG bắn hạ chúng!"+(G.trainingLevel>=30?" Từ LV30 địch còn có PHÁO BINH BẮN LOẠT.":"")+(G.trainingLevel>=40?" Từ LV40 thêm TÊN LỬA HÀNH TRÌNH địch khóa mục tiêu!":"")+(G.trainingLevel>=50?" LV50+ B-52 RẢI THẢM BOM siêu khó — vệt bom dài, tránh xa vòng đỏ!":""));return;}
   announce((G.mega?"ĐẠI CHIẾN 100v100 + MÁY BAY":G.grand?"TRẬN CHIẾN LỚN + MÁY BAY":"COMBINED ARMS")+" — máy bay ném bom hai phe trên đầu: thấy vòng đỏ + cảnh báo BOM RƠI là tránh ngay, xe PHÒNG KHÔNG bắn hạ chúng!");
 }
 /* Thả bom THẬT: bom có mesh rơi theo trọng lực, vòng đỏ điểm rơi,
@@ -23045,11 +23074,91 @@ function combinedBombImpact(b){
         new THREE.Vector3(b.ix,pos.y+1,b.iz),"BOM "+b.owner.def.n);
   }
 }
+/* ===== BOSS LV30+ pháo binh bắn loạt / LV40+ tên lửa hành trình địch ===== */
+function bossSupportShell(target,kind){
+  const tp=target.group.position;
+  const ix=tp.x+rand(-16,16),iz=tp.z+rand(-16,16);
+  const mesh=new THREE.Group();
+  const body=new THREE.Mesh(new THREE.CylinderGeometry(kind==="cruise"?0.8:0.45,kind==="cruise"?0.8:0.45,kind==="cruise"?7:2.6,10),
+    new THREE.MeshStandardMaterial({color:kind==="cruise"?0x8a9296:0x4a4432,roughness:0.45,metalness:0.4}));
+  body.rotation.x=Math.PI/2;mesh.add(body);
+  const nose=new THREE.Mesh(new THREE.ConeGeometry(kind==="cruise"?0.8:0.45,kind==="cruise"?2:1,10),
+    new THREE.MeshStandardMaterial({color:0xb03024,roughness:0.5}));
+  nose.rotation.x=-Math.PI/2;nose.position.z=kind==="cruise"?-4.5:-1.8;mesh.add(nose);
+  if(kind==="cruise")for(let i=0;i<4;i++){const fin=new THREE.Mesh(new THREE.BoxGeometry(0.12,2.6,1.4),
+    new THREE.MeshStandardMaterial({color:0x5c666e,roughness:0.55}));
+    fin.position.z=3.2;fin.rotation.z=i*Math.PI/2;mesh.add(fin);}
+  const splash=kind==="cruise"?26:15;
+  const ring=new THREE.Mesh(new THREE.RingGeometry(splash*0.82,splash,40),
+    new THREE.MeshBasicMaterial({color:kind==="cruise"?0xff7024:0xffb020,transparent:true,opacity:0.9,side:THREE.DoubleSide,depthWrite:false}));
+  ring.rotation.x=-Math.PI/2;ring.position.set(ix,groundHeightAt(ix,iz)+0.7,iz);scene.add(ring);
+  let vel;
+  if(kind==="cruise"){
+    mesh.position.set(ix+rand(-40,40),groundHeightAt(ix,iz)+95,iz-520);
+    vel=new THREE.Vector3((ix-mesh.position.x)/7,-11,74);
+    mesh.rotation.x=0.15;
+  }else{
+    mesh.position.set(ix+rand(-30,30),groundHeightAt(ix,iz)+175,iz+rand(-30,30));
+    vel=new THREE.Vector3((ix-mesh.position.x)/3.4,-18,(iz-mesh.position.z)/3.4);
+  }
+  scene.add(mesh);
+  const bomb={mesh,pos:mesh.position,vel,team:1,owner:{def:{n:kind==="cruise"?"TÊN LỬA HÀNH TRÌNH":"PHÁO BINH BẮN LOẠT"}},
+    ring,ix,iz,splash,dmg:kind==="cruise"?620:270,t:0,warned:false,kind};
+  combinedBombs.push(bomb);window.__combinedBombs=combinedBombs;
+  if(G.player&&G.player.alive){
+    const dp=Math.hypot(ix-G.player.group.position.x,iz-G.player.group.position.z);
+    if(dp<110){bomb.warned=true;
+      bombWarnShow(true,kind==="cruise"?"CẢNH BÁO TÊN LỬA HÀNH TRÌNH — TRÁNH KHỎI VÒNG CAM!":"CẢNH BÁO PHÁO BINH BẮN LOẠT — TRÁNH KHỎI VÒNG VÀNG!");
+      AudioSys.play("hiss",0.9,1.7,dp*0.4,0);
+      setTimeout(()=>{if(!combinedBombs.some(b=>b.warned))bombWarnShow(false);},3000);}
+  }
+  return bomb;
+}
+function bossSupportUpdate(dt){
+  if(!G.boss||G.state!=="battle")return;
+  const lv=G.trainingLevel||1;
+  const targets=G.tanks.filter(t=>t.team===0&&t.alive);
+  if(!targets.length)return;
+  if(G.bossArtyQueue&&G.bossArtyQueue.length){
+    G.bossArtyQueue[0]-=dt;
+    if(G.bossArtyQueue[0]<=0){G.bossArtyQueue.shift();
+      bossSupportShell(targets[Math.floor(Math.random()*targets.length)],"arty");}
+  }
+  if(lv>=30){G.bossArtyCd=(G.bossArtyCd??10)-dt;
+    if(G.bossArtyCd<=0){G.bossArtyCd=rand(17,23);
+      const n=lv>=70?9:lv>=50?8:6;
+      G.bossArtyQueue=Array.from({length:n},(_,i)=>i*0.45);
+      announce("PHÁO BINH ĐỊCH BẮN LOẠT "+n+" quả — vòng vàng trên mặt đất, di chuyển liên tục đừng đứng yên!");
+      AudioSys.boom(0.8,160,"splash");}}
+  if(lv>=40){G.bossCruiseCd=(G.bossCruiseCd??16)-dt;
+    if(G.bossCruiseCd<=0){G.bossCruiseCd=rand(24,32);
+      const tgt=(G.player&&G.player.alive&&Math.random()<0.55)?G.player:targets[Math.floor(Math.random()*targets.length)];
+      bossSupportShell(tgt,"cruise");
+      announce("TÊN LỬA HÀNH TRÌNH ĐỊCH ĐÃ PHÓNG — vòng cam là điểm rơi, tránh xa ngay!");}}
+  if(lv>=60){G.bossSarmatCd=(G.bossSarmatCd??24)-dt;
+    if(G.bossSarmatCd<=0){G.bossSarmatCd=rand(42,52);
+      const owner=G.tanks.find(t=>t.team===1&&t.alive)||targets[0];
+      satanScan(owner,true);
+      for(const t of targets)t.spottedUntil=Math.max(t.spottedUntil||0,G.elapsed+16);
+      announce("CẢNH BÁO: SARMAT PREMIUM 120 ĐẦU ĐẠN ĐỊCH ĐÃ PHÓNG — radar quét tàng hình lộ sạch đội fen, 120 đầu đạn sắp lao xuống, tản ra ngay!");
+      bombWarnShow(true,"CẢNH BÁO SARMAT 120 ĐẦU ĐẠN — TẢN RA, ĐỪNG ĐỨNG CỤM!");
+      setTimeout(()=>bombWarnShow(false),3500);
+      const cx=targets.reduce((a,t)=>a+t.group.position.x,0)/targets.length;
+      const cz=targets.reduce((a,t)=>a+t.group.position.z,0)/targets.length;
+      separateSatan({pos:new THREE.Vector3(cx,groundHeightAt(cx,cz)+260,cz-160),
+        icbmTarget:{x:cx,z:cz},team:1,owner,satanDmg:300,satanAmmo:"AP",satanN:120,controlled:false});
+      window.__bossSarmatLaunched=(window.__bossSarmatLaunched||0)+1;}}
+}
 function combinedUpdate(dt){
+  bossSupportUpdate(dt);
   /* bom đang rơi (kể cả khi máy bay đã bị hạ) */
   for(let i=combinedBombs.length-1;i>=0;i--){
     const b=combinedBombs[i];b.t+=dt;
-    b.vel.y-=26*dt;
+    if(b.kind==="cruise"){b.vel.x+=((b.ix-b.pos.x)*0.55-b.vel.x)*dt*0.7;
+      b.vel.z+=(74-b.vel.z)*dt*0.7;b.vel.y=clamp((groundHeightAt(b.ix,b.iz)+2-b.pos.y)*0.35,-26,-6);
+      if(typeof spawnParticle==="function"&&Math.random()<dt*30)
+        spawnParticle(b.pos.clone(),new THREE.Vector3(rand(-1,1),2,rand(-1,1)),0.9,2.4,0xdddddd,0.5,false,1.5,1);}
+    else b.vel.y-=26*dt;
     b.pos.addScaledVector(b.vel,dt);
     b.mesh.rotation.x=clamp(-b.vel.y*0.02,-0.4,1.2);
     if(b.ring)b.ring.material.opacity=0.45+0.45*Math.abs(Math.sin(performance.now()*0.012));
@@ -23097,8 +23206,12 @@ function combinedUpdate(dt){
       else p.heading+=clamp(dh,-1,1)*dt*(bomber?0.42:0.6);
       if(p.bombCd<=0&&distT<300&&Math.abs(dh)<0.85){
         combinedDropBomb(p,tgt);
-        if(bomber)setTimeout(()=>{if(p.alive&&G.state==="battle"&&tgt.alive)combinedDropBomb(p,tgt);},650);
-        p.bombCd=bomber?rand(11,16):rand(13,19);
+        if(p.def.id==="b52"&&G.boss&&(G.trainingLevel||1)>=50){
+          /* B-52 RẢI THẢM: 9 quả thành vệt dài dọc đường bay */
+          for(let ci=1;ci<9;ci++)setTimeout(()=>{if(p.alive&&G.state==="battle"&&tgt.alive)combinedDropBomb(p,tgt);},ci*420);
+          announce("B-52 RẢI THẢM BOM — 9 quả thành vệt dài, chạy ngang thoát khỏi vòng đỏ!");
+        }else if(bomber)setTimeout(()=>{if(p.alive&&G.state==="battle"&&tgt.alive)combinedDropBomb(p,tgt);},650);
+        p.bombCd=(p.def.id==="b52"&&G.boss)?rand(15,20):bomber?rand(11,16):rand(13,19);
         p.bombTarget=null; // vòng sau chọn mục tiêu mới
       }
     }else{
