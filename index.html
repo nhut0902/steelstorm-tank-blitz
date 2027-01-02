@@ -12957,12 +12957,19 @@ function saveWallet(force){
   if(saveWalletTimer){clearTimeout(saveWalletTimer);saveWalletTimer=null;}
   try{
     const w=wallet();
-    localStorage.setItem(SAVE_KEY,JSON.stringify({
-      v:1,gold:w.gold,silver:w.silver,star:w.star,
+    const payload={v:1,gold:w.gold,silver:w.silver,star:w.star,
       shop:G.shop?Object.assign({},G.shop):savedShopLevels(),
       profile:G.profile?G.profile:((loadSave()||{}).profile||null),
-      savedAt:Date.now()
-    }));
+      savedAt:Date.now()};
+    try{localStorage.setItem(SAVE_KEY,JSON.stringify(payload));}
+    catch(e){
+      /* Đầy quota (replay phình to): bỏ replay rồi ghi lại để level Boss/
+         ví không bị mất im lặng. */
+      try{
+        if(payload.profile&&payload.profile.fx)payload.profile.fx.replays=[];
+        localStorage.setItem(SAVE_KEY,JSON.stringify(payload));
+      }catch(e2){}
+    }
   }catch(e){/* máy chặn localStorage: bỏ qua, tiền vẫn còn trong phiên này */}
 }
 /* lưới an toàn: rời trang / ẩn tab / reload giữa trận cũng ghi lại lần cuối */
@@ -15359,6 +15366,7 @@ function toGarage(){
   $("garage").classList.remove("hidden");
   AudioSys.setEngine(0,false);
   updateResources();
+  if(typeof syncBossLevelUI==="function")syncBossLevelUI();
   showGarageStep("tank");
   showGarageTank(selectedTank());
 }
@@ -18928,8 +18936,11 @@ function fxProfile(){
     f.training.memory={order:"attack",lessons:{},obstacles:[],taught:0};
   if(!Array.isArray(f.training.memory.obstacles))f.training.memory.obstacles=[];
   if(!f.training.memory.lessons||typeof f.training.memory.lessons!=="object")f.training.memory.lessons={};
-  f.training.level=Math.min(100,Math.max(1,Math.floor(f.training.level)||1));
   f.training.cleared=Math.min(100,Math.max(0,Math.floor(f.training.cleared)||0));
+  /* Level không bao giờ tụt: thắng LV2 (cleared=2) thì level tối thiểu 3,
+     kể cả bản lưu cũ ghi level=2 do nhãn/panel chưa refresh. */
+  f.training.level=Math.min(100,Math.max(1,Math.floor(f.training.level)||1,
+    Math.min(100,f.training.cleared+1)));
   f.training.wins=Math.max(0,Math.floor(f.training.wins)||0);
   f.training.unlocked=!!f.training.unlocked||f.training.cleared>=100;
   if(!["practice","lv100","sandbox"].includes(f.training.phase))f.training.phase="practice";
@@ -18944,6 +18955,20 @@ function fxProfile(){
   return f;
 }
 function trainingState(){return fxProfile().training;}
+function syncBossLevelUI(){
+  try{
+    const lv=trainingState().level;
+    const el=document.getElementById("bossLevelLabel");
+    if(el)el.textContent="LEVEL "+lv+"/100"+(superVipUnlocked()?" · SIÊU VIP ĐÃ MỞ":"");
+    const sub=document.getElementById("btnBossSub");
+    if(sub)sub.textContent="LEVEL "+lv+"/100 · "+bossTeamSize()+"v"+bossTeamSize()+
+      " · HAI BÊN BẰNG NHAU"+(G.mode==="boss"?" · VÀO TRẬN":"");
+    const btn=document.getElementById("btnMode");
+    if(btn&&G.mode==="boss"&&typeof fxModeLabel==="function")
+      btn.querySelector(".btnLabel").textContent=fxModeLabel();
+    if(G.mode==="boss"&&typeof renderBossPanel==="function")renderBossPanel();
+  }catch(e){}
+}
 function superVipUnlocked(){try{return !!trainingState().unlocked;}catch(e){return false;}}
 function trainingCfg(level,doubleDiff){
   const lv=Math.min(100,Math.max(1,Math.floor(level)||1)),k=lv-1,t=k/99;
@@ -21441,7 +21466,7 @@ function fxEndBattle(winner,why){
         setTimeout(()=>{try{renderTankGrid();selectTank("supervip");
           showToast("SIÊU VIP đã mở và chọn sẵn — đổi chế độ thường rồi VÀO TRẬN đánh thật nha fen!");}catch(e){}},1600);
       }else{
-        tr.level=Math.min(100,played+1);
+        tr.level=Math.min(100,Math.max(tr.level||1,played+1));
         notes.push("ĐẤU BOSS thắng Level "+played+" → mở Level "+tr.level+"/100");
         notes.push("Thưởng Đấu Boss +"+gold+" vàng +"+silver.toLocaleString("vi-VN")+" bạc");
       }
@@ -21449,6 +21474,7 @@ function fxEndBattle(winner,why){
       notes.push("ĐẤU BOSS Level "+played+" chưa qua — đánh lại level này, tiến trình đã lưu ("+tr.cleared+"/100)");
     }
     saveWallet(true);
+    if(typeof syncBossLevelUI==="function")syncBossLevelUI();
   }
   if(win){
     f.containers++;
@@ -23906,7 +23932,7 @@ function airInitGarageButton(){
 window.NTB={G,input,colliders,templates,propTemplates,decorTemplates,templateFor,REAL_MODELS,TANKS,SETTINGS,openSettings,closeSettings,renderSettings,applySettings,boot,groundHeightAt,isPortrait,updateRotateBlock,startBattle,toGarage,renderer,scene,camera,
   PWA,pwaDownloadOffline,
   wallet,saveWallet,updateResources,SAVE_KEY,
-  tryPlayerFire,canFire,selectTank,trainingState,trainingCfg,superVipUnlocked,fxSetMode,fxProfile,damageTank,endBattle,aliveCount,trainingAllyDefs,trainingBestPool,renderTrainingPanel,trainingMemory,teachSoldiers,placeTrainObstacle,placeObstacleInFront,placeEnemyTankInFront,trainingPhase,trainingIsLv100,trainingIsSandbox,bossTeamSize,bossAllyDefs,bossEnsureAllyIds,bossCounterDefs,bossWavesTotal,bossReinforceCheck,bossSpawnWave,renderBossPanel,addTrainingSoldiers,addTrainingAllyTank,trainingReinforceTick,applyTrainingBot,restoreTrainObstacles,initTrainTeachBar,TRAIN_ORDERS,createTank,updateTankReload,needsSupplyCrane,ammoStockTotal,applyLayout,startLayoutEdit,stopLayoutEdit,showGarageStep,resetInputs,crewSay,CREW,CREW_VN,
+  tryPlayerFire,canFire,selectTank,trainingState,trainingCfg,superVipUnlocked,fxSetMode,fxProfile,damageTank,endBattle,aliveCount,trainingAllyDefs,trainingBestPool,renderTrainingPanel,trainingMemory,teachSoldiers,placeTrainObstacle,placeObstacleInFront,placeEnemyTankInFront,trainingPhase,trainingIsLv100,trainingIsSandbox,bossTeamSize,bossAllyDefs,bossEnsureAllyIds,bossCounterDefs,bossWavesTotal,bossReinforceCheck,bossSpawnWave,renderBossPanel,syncBossLevelUI,addTrainingSoldiers,addTrainingAllyTank,trainingReinforceTick,applyTrainingBot,restoreTrainObstacles,initTrainTeachBar,TRAIN_ORDERS,createTank,updateTankReload,needsSupplyCrane,ammoStockTotal,applyLayout,startLayoutEdit,stopLayoutEdit,showGarageStep,resetInputs,crewSay,CREW,CREW_VN,
   CREW_PACK_LINES,CREW_PACK_DIR,preloadCrewPack,
   crewAudioState:()=>crewAudio?{src:crewAudio.src,paused:crewAudio.paused,ended:crewAudio.ended,
     currentTime:crewAudio.currentTime,duration:crewAudio.duration,readyState:crewAudio.readyState}:null,
